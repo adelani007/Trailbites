@@ -91,7 +91,7 @@ export function Layout({ children }: LayoutProps) {
 
       <footer className="border-t border-border/40 py-6 md:py-8 bg-muted/20">
         <div className="container px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left text-sm text-muted-foreground">
-          <p>© 2025 TrailByte. Built for the wild.</p>
+          <p>© 2025 ADUTECH EMPIRE. Built for the wild.</p>
           <p>Remember to Leave No Trace.</p>
         </div>
       </footer>
